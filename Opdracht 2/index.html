@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Bootstrap - Rows and Columns</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+        crossorigin="anonymous"
+    >
+
+    <!-- Eigen CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- SECTION 1: TABEL -->
+    <section class="container achtergrond-licht">
+        <div class="row">
+            <div class="col">
+                <div class="achtergrond-wit afgerond">
+                    <h2>Overzicht studenten</h2>
+
+                    <table class="table table-striped table-hover">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>Voornaam</th>
+                                <th>Achternaam</th>
+                                <th>Leeftijd</th>
+                                <th>Woonplaats</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Jan</td>
+                                <td>Jansen</td>
+                                <td>20</td>
+                                <td>Venray</td>
+                            </tr>
+                            <tr>
+                                <td>Piet</td>
+                                <td>Peeters</td>
+                                <td>22</td>
+                                <td>Venlo</td>
+                            </tr>
+                            <tr>
+                                <td>Lisa</td>
+                                <td>Bakker</td>
+                                <td>19</td>
+                                <td>Nijmegen</td>
+                            </tr>
+                            <tr>
+                                <td>Emma</td>
+                                <td>Visser</td>
+                                <td>21</td>
+                                <td>Boxmeer</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SECTION 2: TWEE KOLOMMEN -->
+    <section class="container achtergrond-donker">
+        <div class="row">
+            <div class="col">
+                <h2>Over ons</h2>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-4">
+                <div class="achtergrond-wit afgerond">
+                    <h3>Onze informatie</h3>
+
+                    <ul>
+                        <li>Studenten</li>
+                        <li>Docenten</li>
+                        <li>Opleidingen</li>
+                        <li>Projecten</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-8">
+                <div class="achtergrond-wit afgerond">
+                    <h3>Wie zijn wij?</h3>
+
+                    <p>
+                        Wij zijn een groep studenten die bezig is met
+                        het leren van HTML, CSS en Bootstrap.
+                        Met Bootstrap kunnen we eenvoudig mooie en
+                        overzichtelijke websites maken.
+                    </p>
+
+                    <p>
+                        Door gebruik te maken van rows en columns
+                        kunnen we onze website verdelen in verschillende
+                        onderdelen. Hierdoor blijft de website
+                        overzichtelijk en gebruiksvriendelijk.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SECTION 3: TWEE KOLOMMEN -->
+    <section class="container achtergrond-licht">
+        <div class="row">
+            <div class="col">
+                <h2>Onze hobby's</h2>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-6">
+                <div class="achtergrond-wit afgerond">
+                    <h3>Sport</h3>
+
+                    <img
+                        src="https://placecats.com/300/200"
+                        class="img-fluid rounded mb-3"
+                        alt="Kat als voorbeeldafbeelding"
+                    >
+
+                    <p>
+                        In onze vrije tijd vinden we het leuk om
+                        verschillende sporten te doen.
+                        Sporten is gezond en zorgt voor ontspanning.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-6">
+                <div class="achtergrond-wit afgerond">
+                    <h3>Vrije tijd</h3>
+
+                    <p>
+                        Naast school hebben we natuurlijk ook tijd
+                        voor andere activiteiten. Denk bijvoorbeeld
+                        aan gamen, muziek luisteren, films kijken
+                        en afspreken met vrienden.
+                    </p>
+
+                    <p>
+                        Iedereen heeft zijn eigen hobby's en
+                        interesses.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SECTION 4: DRIE KOLOMMEN -->
+    <section class="container achtergrond-donker">
+        <div class="row">
+            <div class="col">
+                <h2>Onze onderwerpen</h2>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-4">
+                <div class="achtergrond-wit afgerond">
+                    <h3>HTML</h3>
+
+                    <p>
+                        HTML gebruiken we om de structuur van
+                        een website te maken.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-4">
+                <div class="achtergrond-wit afgerond">
+                    <h3>CSS</h3>
+
+                    <p>
+                        CSS gebruiken we om een website vorm
+                        te geven met kleuren en stijlen.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-4">
+                <div class="achtergrond-wit afgerond">
+                    <h3>Bootstrap</h3>
+
+                    <p>
+                        Bootstrap helpt ons om snel een
+                        responsive website te bouwen.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"
+    ></script>
+
+</body>
+</html>

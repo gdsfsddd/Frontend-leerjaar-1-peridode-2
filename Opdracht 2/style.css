@@ -1,0 +1,52 @@
+
+/* Algemene instellingen */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Achtergrondkleuren */
+.achtergrond-licht {
+    background-color: #eee;
+    padding: 20px;
+}
+
+.achtergrond-donker {
+    background-color: #aaa;
+    padding: 20px;
+}
+
+.achtergrond-wit {
+    background-color: #fff;
+    padding: 15px;
+}
+
+/* Afgeronde hoeken */
+.afgerond {
+    border-radius: 12px;
+}
+
+/* Koppen */
+h2 {
+    margin-bottom: 20px;
+}
+
+h3 {
+    margin-bottom: 15px;
+}
+
+/* Afbeeldingen */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Tabellen */
+table {
+    margin-bottom: 0 !important;
+}
+
+/* Ruimte tussen de secties */
+section {
+    margin-bottom: 20px;
+}
